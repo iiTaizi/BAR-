@@ -1,0 +1,25 @@
+{
+  "name": "attention-bar-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一线 · 注意力条 — 可拖动的本机悬浮窗，带持久化后端与 Agent API",
+  "type": "module",
+  "main": "app/main.mjs",
+  "bin": {
+    "attention-bar": "./cli/attention-bar.mjs"
+  },
+  "scripts": {
+    "setup": "install-electron",
+    "start": "node app/launch.mjs",
+    "start:fg": "node app/launch.mjs --foreground",
+    "backend": "node backend/server.mjs",
+    "cli": "node cli/attention-bar.mjs",
+    "test": "node --test backend/tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "electron": "^43.3.0"
+  }
+}

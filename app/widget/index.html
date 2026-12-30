@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>一线 · 注意力条</title>
+    <link rel="stylesheet" href="./fonts/inter/index.css" />
+    <link rel="stylesheet" href="./fonts/noto-sans-sc/index.css" />
+    <link rel="stylesheet" href="./widget.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <div class="shell">
+        <header class="bar">
+          <div class="bar-main bar-main--loading" role="status" aria-live="polite">
+            <span class="bar-brand" aria-hidden="true"><span class="grip"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="brand-word">一线</span></span>
+            <span class="bar-text"><span class="loading-line"><span class="spinner" aria-hidden="true"></span>正在读取本机状态…</span></span>
+          </div>
+        </header>
+      </div>
+    </div>
+    <div id="width-grip" role="separator" aria-orientation="vertical" aria-label="窗口宽度"
+         aria-valuemin="390" aria-valuemax="1200" aria-valuenow="640" tabindex="0"
+         title="拖动调宽，双击还原" hidden></div>
+    <script type="module" src="./widget.js"></script>
+  </body>
+</html>

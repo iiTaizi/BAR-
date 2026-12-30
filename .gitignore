@@ -1,0 +1,15 @@
+/data/
+node_modules/
+/backend/tests/_tmp/
+/screenshots/*-dragging.png
+/screenshots/*-add-form.png
+/screenshots/*-handoff.png
+/screenshots/*-history.png
+*.log
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+.DS_Store
